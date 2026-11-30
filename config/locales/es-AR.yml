@@ -41,6 +41,9 @@ es-AR:
         terms_hint_html: Leé los %{terms} y la %{privacy} antes de aceptar (se abren en una pestaña nueva)
         terms_link: términos y condiciones
     shared:
+      google_button:
+        label: Continuar con Google
+        separator: o
       minimum_password_length:
         one: "(%{count} carácter como mínimo)"
         other: "(%{count} caracteres como mínimo)"

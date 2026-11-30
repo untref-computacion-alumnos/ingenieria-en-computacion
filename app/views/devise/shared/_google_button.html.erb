@@ -1,0 +1,6 @@
+<% if Rails.configuration.x.google_sign_in %>
+  <div class="divider">
+    <%= t("devise.shared.google_button.separator") %>
+  </div>
+  <%= button_to t("devise.shared.google_button.label"), user_google_oauth2_omniauth_authorize_path, form: { data: { turbo: false } }, class: "btn btn-outline w-full" %>
+<% end %>

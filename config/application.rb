@@ -23,5 +23,7 @@ module IngenieriaEnComputacion
     config.i18n.default_locale = :"es-AR"
     config.i18n.fallbacks = [:es]
     config.load_defaults 8.1
+    config.x.google_sign_in = ENV.fetch("GOOGLE_CLIENT_ID",
+                                        nil).present? && ENV.fetch("GOOGLE_CLIENT_SECRET", nil).present?
   end
 end

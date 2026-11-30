@@ -2,7 +2,8 @@
 
 class User < ApplicationRecord
   rolify
-  devise :database_authenticatable, :registerable, :recoverable, :rememberable, :validatable
+  devise :database_authenticatable, :registerable, :recoverable, :rememberable, :validatable, :omniauthable,
+         omniauth_providers: %i[google_oauth2]
   attribute :terms, :boolean
   attribute :google_just_linked, :boolean, default: false
   belongs_to :study_plan, optional: true
