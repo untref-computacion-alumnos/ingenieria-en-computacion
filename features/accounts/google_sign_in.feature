@@ -1,4 +1,4 @@
-@accounts @US-16 @wip
+@accounts @US-16
 Feature: Google sign in
   As a student
   I want to sign in with my Google account
