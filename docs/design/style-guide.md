@@ -85,8 +85,8 @@ met) uses the `status-pending` look, and **Blocked** (some prerequisite is missi
   real `<label class="fieldset-legend">` and an `input w-full`, plus a hint (`<p class="label">`) tied to the input with
   `aria-describedby` when useful. Errors go in an `alert alert-error alert-soft` with `role="alert"` that lists the
   sentences; an error is never only a color. Set `autocomplete` on every field that has a standard value.
-- **Acount recovery**: the login page has one quiet text link, "¿Ha olvidado su contraseña?" (`link` class), below
-  the form. The two recovery pages follow the _Forms_ rules. Whatever email is typed, the answer is the same
+- **Account recovery**: the login page has one quiet text link, "¿Ha olvidado su contraseña?" (`link` class), below
+  the form, and only where mail can be sent (`config.x.password_reset`; the pages answer 404 otherwise). The two recovery pages follow the _Forms_ rules. Whatever email is typed, the answer is the same
   sentence in the green flash box (the app never says whether an account exists).
 - **Account links** live in the `<header>` of the layout: "Crear cuenta" when signed out; a quiet "Mi plan" text link
   (`link` class), the email and a "Cerrar sesión" button (not a link, sign out is `DELETE`) when signed in.
@@ -119,6 +119,11 @@ met) uses the `status-pending` look, and **Blocked** (some prerequisite is missi
   labelled `<nav>` that links to both. The sign-up form has a required "Acepto los términos y condiciones"
   checkbox (`checkbox` class, label beside it) with a hint that links to both pages, which open in a new tab and
   say so. The server also rejects a sign-up without it.
+- **Google sign in**: the "Continuar con Google" button (`btn btn-outline w-full`, a `button_to` with Turbo off,
+  because the request leaves the app) goes below the login and sign-up forms, separated by a `divider` ("o"). It is
+  rendered only when the Google credentials exist (`config.x.google_sign_in`). A new Google account lands on a
+  one-column page that asks to accept the terms before the user is created; it follows the _Forms_ rules. Failures
+  (unverified email, email taken, cancelled) come back to the login page in the flash box.
 - Prefer server-rendered Turbo over custom JavaScript. Add a Stimulus controller only when Turbo cannot do it.
 - Motion is small and wrapped in `motion-safe:`; `prefers-reduced-motion` is also respected globally.
 

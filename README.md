@@ -10,7 +10,7 @@ small, tested pull requests.
 
 | Area                 | Tools                                                      |
 | -------------------- | ---------------------------------------------------------- |
-| Language / framework | Ruby 4.0.9, Rails 8.1                                      |
+| Language / framework | Ruby 4.0.10, Rails 8.1                                     |
 | Database             | PostgreSQL 17 (Solid Queue, Cache and Cable in production) |
 | Front end            | Hotwire, Tailwind CSS 4 + daisyUI, ViewComponent           |
 | Auth                 | Devise, Pundit, Rolify                                     |
@@ -79,13 +79,17 @@ Prefix `bin/dc` commands with `LOCAL=1` to run them without Docker.
 
 ## Configuration
 
-| Variable       | Default                            | Purpose                                      |
-| -------------- | ---------------------------------- | -------------------------------------------- |
-| `DB_HOST`      | `localhost` (`db` in Compose)      | PostgreSQL host                              |
-| `DB_USER`      | `postgres`                         | PostgreSQL user                              |
-| `DB_PASSWORD`  | `postgres`                         | PostgreSQL password                          |
-| `SMTP_HOST`    | `localhost` (`mailpit` in Compose) | Development mail server                      |
-| `COVERAGE_MIN` | `90`                               | Minimum line coverage (`bin/coverage-check`) |
+| Variable                 | Default                                | Purpose                                                                                          |
+| ------------------------ | -------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| `DB_HOST`                | `localhost` (`db` in Compose)          | PostgreSQL host                                                                                  |
+| `DB_USER`                | `postgres`                             | PostgreSQL user                                                                                  |
+| `DB_PASSWORD`            | `postgres`                             | PostgreSQL password                                                                              |
+| `SMTP_HOST`              | `localhost` (`mailpit` in Compose)     | Development mail server                                                                          |
+| `COVERAGE_MIN`           | `90`                                   | Minimum line coverage (`bin/coverage-check`)                                                     |
+| `GOOGLE_CLIENT_ID`       | empty                                  | Google OAuth client id; the Google button shows only if both Google variables are set            |
+| `GOOGLE_CLIENT_SECRET`   | empty                                  | Google OAuth client secret (never commit it)                                                     |
+| `PASSWORD_RESET_ENABLED` | unset (`true` in development and test) | Set to `true` in production once mail can be sent; otherwise the password link and pages are off |
+| `APP_HOST`               | `example.com` (production)             | Public host used in mail links                                                                   |
 
 Secrets never go in git: use Rails credentials and GitHub secrets.
 

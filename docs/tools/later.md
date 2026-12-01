@@ -27,7 +27,6 @@ were already accepted and have a trigger story; the rest are open options to dec
 - **icalendar** — Generates `.ics` feeds for Google Calendar/Outlook. Trigger: US-307.
 - **web-push** — Browser push notifications (needs HTTPS and a service worker, i.e. PWA). Trigger: US-309.
 - **telegram-bot-ruby** — Telegram bot API client for reminders and queries. Trigger: US-608.
-- **OmniAuth (Google)** — Social login on top of Devise; can be restricted to the institutional domain. Trigger: US-206.
 - **Sentry (free plan)** — Error tracking with stack traces and alerts in production. The free plan is enough
   for a small project; GlitchTip is a self-hosted open-source alternative if limits become a problem. Verify current plan limits.
 - **Lograge** — One-line, structured request logs; easier to read in hosting dashboards.

@@ -41,6 +41,9 @@ es-AR:
         terms_hint_html: Leé los %{terms} y la %{privacy} antes de aceptar (se abren en una pestaña nueva)
         terms_link: términos y condiciones
     shared:
+      google_button:
+        label: Continuar con Google
+        separator: o
       minimum_password_length:
         one: "(%{count} carácter como mínimo)"
         other: "(%{count} caracteres como mínimo)"
@@ -67,6 +70,9 @@ es-AR:
       data:
         body: Guardamos tu correo electrónico, tu contraseña (cifrada, nunca en texto plano), el plan de estudios que cursás y el estado, la nota y la fecha de aprobación que cargás en cada materia. Cuando creás tu cuenta, guardamos también cuándo aceptaste los términos y condiciones.
         title: Qué datos guardamos
+      google:
+        body: Si entrás con Google, recibimos de Google tu correo electrónico, si está verificado y un identificador de tu cuenta. Guardamos el correo y el identificador. Nunca recibimos tu contraseña de Google
+        title: Si entrás con Google
       intro: Acá te contamos qué datos guarda la aplicación y para qué los usamos.
       progress:
         body: Tu avance es privado por defecto. Nadie más puede verlo.
@@ -141,6 +147,24 @@ es-AR:
       position: Año %{year} - Cuatrimestre %{term}
       prerequisites: Correlativas
   users:
+    google_registrations:
+      create:
+        success: Creamos tu cuenta con Google.
+      expired: El registro con Google venció. Empezá de nuevo.
+      new:
+        intro: Vas a crear tu cuenta con el correo %{email}
+        submit: Crear mi cuenta
+        title: Último paso
+    omniauth_callbacks:
+      failure:
+        message: No pudimos iniciar sesión con Google. Probá de nuevo.
+      google:
+        linked: Vinculamos tu cuenta con Google. Por seguridad, tu contraseña anterior ya no funciona.
+        success: Iniciaste sesión con Google.
+        taken: Ese correo ya está vinculado a otra cuenta de Google.
+        unverified: Tu cuenta de Google no tiene el correo verificado.
+    passwords:
+      unavailable: Por ahora no podemos enviar correos para recuperar la contraseña. Si tu correo es de Google, usá "Continuar con Google"
     study_plans:
       edit:
         intro: Mostramos tu malla y tu avance según el plan que cursás

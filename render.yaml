@@ -13,15 +13,19 @@ services:
     dockerfilePath: ./Dockerfile
     healthCheckPath: /up
     envVars:
+      - key: APP_HOST
+        sync: false
       - key: DATABASE_URL
         fromDatabase:
           name: ingenieria-en-computacion-db
           property: connectionString
-      - key: RAILS_MASTER_KEY
+      - key: GOOGLE_CLIENT_ID
         sync: false
-      - key: APP_HOST
+      - key: GOOGLE_CLIENT_SECRET
         sync: false
       - key: HTTP_PORT
         value: "10000"
+      - key: RAILS_MASTER_KEY
+        sync: false
       - key: SOLID_QUEUE_IN_PUMA
         value: "true"

@@ -4,6 +4,7 @@
 # Ignore all environment files.
 /.env*
 .env*
+!.env.example
 
 # Reference values for the Render dashboard (holds secrets).
 render.env

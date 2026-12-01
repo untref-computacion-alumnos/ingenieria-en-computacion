@@ -7,7 +7,7 @@
 | US-203 | As a **student**, I want to export all my data, so that I control it. |
 | US-204 | As a **student**, I want to delete my account and data, so that I can leave at any time. |
 | US-205 | As a **student**, I want a profile page with my display name and privacy settings, so that I choose what is visible. |
-| US-206 | As a **student**, I want to sign in with Google (OmniAuth), so that I don't need another password. |
+| US-206 | Replaced by [US-16](../mvp/US-16-google-sign-in.md) (sign in with Google). |
 | US-207 | As a **student**, I want to sign in with the faculty identity when available, so that login is unified. |
 | US-208 | As a **team**, we want login attempts throttled (Rack::Attack) and account lockout, so that accounts are harder to attack. |
 | US-209 | As an **admin**, I want to assign roles (teacher, moderator, admin) to users, so that permissions match responsibilities. |

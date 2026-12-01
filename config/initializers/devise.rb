@@ -49,7 +49,8 @@ Devise.setup do |config|
   # config.sign_out_all_scopes = true
   # config.navigational_formats = ['*/*', :html, :turbo_stream]
   config.sign_out_via = :delete
-  # config.omniauth :github, 'APP_ID', 'APP_SECRET', scope: 'user,public_repo'
+  config.omniauth :google_oauth2, ENV.fetch("GOOGLE_CLIENT_ID", nil), ENV.fetch("GOOGLE_CLIENT_SECRET", nil),
+                  name: :google, scope: "openid,email", prompt: "select_account"
   # config.warden do |warden_config|
   #   warden_config.intercept_401 = false
   #   warden_config.default_strategies(scope: :user).unshift :some_external_strategy

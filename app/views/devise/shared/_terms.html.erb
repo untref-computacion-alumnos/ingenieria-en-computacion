@@ -1,0 +1,9 @@
+<fieldset class="fieldset">
+  <div class="flex items-center gap-2">
+    <%= form.check_box :terms, required: true, aria: { describedby: "terms_hint" }, class: "checkbox" %>
+    <%= form.label :terms, t("devise.registrations.new.accept_terms"), class: "label" %>
+  </div>
+  <p id="terms_hint" class="label">
+  <%= t("devise.registrations.new.terms_hint_html", terms: link_to(t("devise.registrations.new.terms_link"), terms_path, target: "_blank", rel: "noopener", class: "link"), privacy: link_to(t("devise.registrations.new.privacy_link"), privacy_path, target: "_blank", rel: "noopener", class: "link")) %>
+  </p>
+</fieldset>

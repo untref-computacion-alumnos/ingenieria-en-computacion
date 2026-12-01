@@ -9,7 +9,8 @@ When("I visit the terms page") do
 end
 
 When("I sign up without accepting the terms") do
-  sign_up_with("ana@example.com", accept_terms: false)
+  fill_in_sign_up_form("ana@example.com")
+  click_button I18n.t("devise.registrations.new.sign_up")
 end
 
 Then("I should see the privacy notice") do
