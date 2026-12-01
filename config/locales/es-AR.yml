@@ -144,6 +144,14 @@ es-AR:
       position: Año %{year} - Cuatrimestre %{term}
       prerequisites: Correlativas
   users:
+    google_registrations:
+      create:
+        success: Creamos tu cuenta con Google.
+      expired: El registro con Google venció. Empezá de nuevo.
+      new:
+        intro: Vas a crear tu cuenta con el correo %{email}
+        submit: Crear mi cuenta
+        title: Último paso
     omniauth_callbacks:
       failure:
         message: No pudimos iniciar sesión con Google. Probá de nuevo.

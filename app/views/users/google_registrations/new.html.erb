@@ -1,0 +1,13 @@
+<div class="mx-auto max-w-md py-6">
+  <h1 class="text-3xl font-bold pb-4">
+    <%= t(".title") %>
+  </h1>
+  <p class="pb-4">
+    <%= t(".intro", email: @user.email) %>
+  </p>
+  <%= form_with(model: @user, scope: :user, url: users_google_registration_path, class: "space-y-4") do |f| %>
+    <%= render "devise/shared/error_messages", resource: @user %>
+    <%= render "devise/shared/terms", form: f %>
+    <%= f.submit t(".submit"), class: "btn btn-primary w-full" %>
+  <% end %>
+</div>
