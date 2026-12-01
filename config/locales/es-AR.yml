@@ -144,6 +144,14 @@ es-AR:
       position: Año %{year} - Cuatrimestre %{term}
       prerequisites: Correlativas
   users:
+    omniauth_callbacks:
+      failure:
+        message: No pudimos iniciar sesión con Google. Probá de nuevo.
+      google:
+        linked: Vinculamos tu cuenta con Google. Por seguridad, tu contraseña anterior ya no funciona.
+        success: Iniciaste sesión con Google.
+        taken: Ese correo ya está vinculado a otra cuenta de Google.
+        unverified: Tu cuenta de Google no tiene el correo verificado.
     study_plans:
       edit:
         intro: Mostramos tu malla y tu avance según el plan que cursás

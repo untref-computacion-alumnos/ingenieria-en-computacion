@@ -7,7 +7,7 @@ RSpec.describe "Google sign in button" do
     describe "on #{page_path}" do
       it "posts to the Google authorization path, without Turbo" do
         get public_send(page_path)
-        action = user_google_oauth2_omniauth_authorize_path
+        action = user_google_omniauth_authorize_path
         assert_select "form[action='#{action}'][method='post'][data-turbo='false']" do
           assert_select "button", text: I18n.t("devise.shared.google_button.label")
         end
