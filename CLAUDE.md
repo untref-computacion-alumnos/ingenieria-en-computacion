@@ -23,7 +23,7 @@ Details: [docs/product/vision.md](docs/product/vision.md), [docs/product/domain.
 ## Product decisions (from the discovery questionnaire)
 
 - Scope: a single career. Study plans are **versioned** (e.g. 2011, 2018…) with **equivalences** between plans.
-- Login: email + password now (Devise); Google OAuth later; faculty login maybe much later.
+- Login: email + password and Google (Devise + OmniAuth, US-16); faculty login maybe much later.
 - Anonymous mode: anyone can view the grid; saving progress requires an account.
 - Subject statuses: pending / in progress / regular / approved / promoted (with or without final exam),
   plus free / retaking / dropped; grade + approval date.

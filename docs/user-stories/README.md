@@ -25,8 +25,10 @@ Work top to bottom. Each story depends only on the ones above it.
 | 13 | [US-13](mvp/US-13-progress-percentage.md) | See my progress percentage | Progress | S |
 | 14 | [US-14](mvp/US-14-grade-and-date.md) | Record grade and approval date | Progress | S |
 | 15 | [US-15](mvp/US-15-privacy-notice.md) | Privacy notice and terms | Privacy | S |
+| 16 | [US-16](mvp/US-16-google-sign-in.md) | Sign in with Google | Accounts | M |
 
-Release milestone: when US-15 is done the MVP is ready to promote to `prod`.
+Release milestone: when US-15 is done the MVP is ready to promote to `prod`. US-16 is not required for it: the
+Google button only shows when credentials are configured, so it can follow the MVP.
 
 ## Backlog (beyond the MVP)
 

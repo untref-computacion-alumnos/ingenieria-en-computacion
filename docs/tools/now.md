@@ -26,7 +26,7 @@ Versions: use the latest stable at install time and let Bundler pin them.
 
 | Tool | Why |
 | --- | --- |
-| Devise (+ devise-i18n) | Complete email/password auth, reset, ready for OmniAuth later. |
+| Devise (+ devise-i18n) | Complete email/password auth, reset, plus Google sign in through OmniAuth (US-16). |
 | Pundit | One policy class per resource; plain Ruby, easy to test. |
 | Rolify | Multiple roles per user (student, teacher, moderator, admin). |
 | rails-i18n | Spanish (es-AR) translations for dates, errors, pluralization. |
@@ -90,4 +90,3 @@ These were accepted; the trigger story installs them. Descriptions in [later.md]
 | icalendar, web-push, telegram-bot-ruby | US-307, US-309, US-608 |
 | Sentry (free plan) + Lograge | First deploy to `prod` (US-01 for `test` if desired) |
 | Mission Control Jobs | First background job in production |
-| OmniAuth Google | US-206 |
