@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 Rails.application.routes.draw do
-  devise_for :users, controllers: { omniauth_callbacks: "users/omniauth_callbacks" }
+  devise_for :users, controllers: { omniauth_callbacks: "users/omniauth_callbacks", passwords: "users/passwords" }
   get "privacy", to: "pages#privacy"
   get "terms", to: "pages#terms"
   get "up" => "rails/health#show", as: :rails_health_check

@@ -160,6 +160,8 @@ es-AR:
         success: Iniciaste sesión con Google.
         taken: Ese correo ya está vinculado a otra cuenta de Google.
         unverified: Tu cuenta de Google no tiene el correo verificado.
+    passwords:
+      unavailable: Por ahora no podemos enviar correos para recuperar la contraseña. Si tu correo es de Google, usá "Continuar con Google"
     study_plans:
       edit:
         intro: Mostramos tu malla y tu avance según el plan que cursás

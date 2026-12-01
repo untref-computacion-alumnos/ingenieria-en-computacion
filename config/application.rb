@@ -25,5 +25,6 @@ module IngenieriaEnComputacion
     config.load_defaults 8.1
     config.x.google_sign_in = ENV.fetch("GOOGLE_CLIENT_ID",
                                         nil).present? && ENV.fetch("GOOGLE_CLIENT_SECRET", nil).present?
+    config.x.password_reset = true
   end
 end
