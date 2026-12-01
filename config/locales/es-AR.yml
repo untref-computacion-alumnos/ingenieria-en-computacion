@@ -70,6 +70,9 @@ es-AR:
       data:
         body: Guardamos tu correo electrónico, tu contraseña (cifrada, nunca en texto plano), el plan de estudios que cursás y el estado, la nota y la fecha de aprobación que cargás en cada materia. Cuando creás tu cuenta, guardamos también cuándo aceptaste los términos y condiciones.
         title: Qué datos guardamos
+      google:
+        body: Si entrás con Google, recibimos de Google tu correo electrónico, si está verificado y un identificador de tu cuenta. Guardamos el correo y el identificador. Nunca recibimos tu contraseña de Google
+        title: Si entrás con Google
       intro: Acá te contamos qué datos guarda la aplicación y para qué los usamos.
       progress:
         body: Tu avance es privado por defecto. Nadie más puede verlo.

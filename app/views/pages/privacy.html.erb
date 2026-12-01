@@ -11,6 +11,11 @@
       <%= t(".data.body") %>
     </p>
   <% end %>
+  <%= render LegalSectionComponent.new(id: "privacy_google", title: t(".google.title")) do %>
+    <p>
+      <%= t(".google.body") %>
+    </p>
+  <% end %>
   <%= render LegalSectionComponent.new(id: "privacy_use", title: t(".use.title")) do %>
     <p>
       <%= t(".use.body") %>

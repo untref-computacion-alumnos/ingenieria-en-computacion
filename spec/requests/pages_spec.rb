@@ -35,7 +35,7 @@ RSpec.describe "Pages" do
 
   describe "GET /privacy" do
     it_behaves_like "a public legal page", path: "/privacy", scope: "pages.privacy",
-                                           sections: %w[data use progress rights]
+                                           sections: %w[data google use progress rights]
 
     it "says that the progress is private by default" do
       get privacy_path
@@ -45,6 +45,11 @@ RSpec.describe "Pages" do
     it "announces that exporting and deleting the data is coming" do
       get privacy_path
       expect(response.body).to include(I18n.t("pages.privacy.rights.body"))
+    end
+
+    it "says what is received from Google" do
+      get privacy_path
+      expect(response.body).to include(I18n.t("pages.privacy.google.body"))
     end
   end
 
